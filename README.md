@@ -9,7 +9,7 @@
 
 ### 👩‍💻 About Me
 
-- 🎓 I’m a **3rd-year B.Tech (CSE)** student passionate about building real-world tech projects.
+- 🎓 I’m a *4th-year B.Tech (CSE)** student passionate about building real-world tech projects.
 - 💻 Currently learning **Artificial Intelligence, Machine Learning & Advanced Web Development**.
 - 🔭 Working on:
   - ❤️ **Heart Disease Prediction System using Machine Learning**
